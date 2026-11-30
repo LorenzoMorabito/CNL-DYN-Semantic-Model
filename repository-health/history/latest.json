@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-11-23T10:05:11Z",
+  "timestamp": "2026-11-30T10:53:25Z",
   "repository": "LorenzoMorabito/CNL-DYN-Semantic-Model",
   "mode": "schedule",
   "branch": "master",
   "commit": "4d87b15b1e6d543b189d8c59afb505ea3da4ba94",
   "git_core": {
     "size_pack_mb": 0.1,
-    "object_count": 446,
-    "packed_object_count": 446,
+    "object_count": 455,
+    "packed_object_count": 455,
     "pack_count": 1,
     "loose_object_count": 0
   },
@@ -75,12 +75,18 @@
     ]
   },
   "history": {
-    "max_blob_mb": 0.06,
+    "max_blob_mb": 0.07,
     "max_blob_path": "repository-health/history/top-files-history.csv",
     "blob_over_1mb": 0,
     "blob_over_5mb": 0,
     "blob_over_max": 0,
     "largest_blobs": [
+      {
+        "sha": "71af022a3803cc03a386ee5278414782017275b9",
+        "path": "repository-health/history/top-files-history.csv",
+        "size_b": 70170,
+        "size_mb": 0.07
+      },
       {
         "sha": "c0d0e161cfad16a3fbf9163bb11522ac25a40779",
         "path": "repository-health/history/top-files-history.csv",
@@ -134,12 +140,6 @@
         "path": "repository-health/history/top-files-history.csv",
         "size_b": 51621,
         "size_mb": 0.05
-      },
-      {
-        "sha": "7935489c1c271e9f48f2f0c80eb42d049cc8936d",
-        "path": "repository-health/history/top-files-history.csv",
-        "size_b": 49560,
-        "size_mb": 0.05
       }
     ]
   },
@@ -151,7 +151,7 @@
   "file_growth": {
     "hasBaseline": true,
     "baseline_commit": "4d87b15b1e6d543b189d8c59afb505ea3da4ba94",
-    "baseline_timestamp": "2026-11-16T08:51:56Z",
+    "baseline_timestamp": "2026-11-23T10:05:11Z",
     "new_entries_count": 0,
     "grown_entries_count": 0,
     "shrunk_entries_count": 0,
@@ -267,7 +267,7 @@
     "warning_reasons": []
   },
   "git_sizer": {
-    "available": false,
+    "available": true,
     "output_path": ".\\repository-health\\outputs\\current\\git-sizer.txt"
   }
 }
