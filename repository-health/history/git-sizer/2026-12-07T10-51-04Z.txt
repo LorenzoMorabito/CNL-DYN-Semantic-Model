@@ -1,0 +1,53 @@
+Processing blobs: 235                        
+Processing trees: 194                        
+Processing commits: 37                        
+Matching commits to trees: 37                        
+Processing annotated tags: 0                        
+Processing references: 3                        
+| Name                         | Value     | Level of concern               |
+| ---------------------------- | --------- | ------------------------------ |
+| Overall repository size      |           |                                |
+| * Commits                    |           |                                |
+|   * Count                    |    37     |                                |
+|   * Total size               |  12.2 KiB |                                |
+| * Trees                      |           |                                |
+|   * Count                    |   194     |                                |
+|   * Total size               |   109 KiB |                                |
+|   * Total tree entries       |  2.22 k   |                                |
+| * Blobs                      |           |                                |
+|   * Count                    |   235     |                                |
+|   * Total size               |  1.96 MiB |                                |
+| * Annotated tags             |           |                                |
+|   * Count                    |     0     |                                |
+| * References                 |           |                                |
+|   * Count                    |     3     |                                |
+|     * Branches               |     1     |                                |
+|     * Remote-tracking refs   |     2     |                                |
+|                              |           |                                |
+| Biggest objects              |           |                                |
+| * Commits                    |           |                                |
+|   * Maximum size         [1] |   345 B   |                                |
+|   * Maximum parents      [1] |     1     |                                |
+| * Trees                      |           |                                |
+|   * Maximum entries      [2] |    70     |                                |
+| * Blobs                      |           |                                |
+|   * Maximum size         [3] |  70.5 KiB |                                |
+|                              |           |                                |
+| History structure            |           |                                |
+| * Maximum history depth      |    35     |                                |
+| * Maximum tag depth          |     0     |                                |
+|                              |           |                                |
+| Biggest checkouts            |           |                                |
+| * Number of directories  [4] |    20     |                                |
+| * Maximum path depth     [4] |     5     |                                |
+| * Maximum path length    [4] |   103 B   | *                              |
+| * Number of files        [5] |   108     |                                |
+| * Total size of files    [5] |   533 KiB |                                |
+| * Number of symlinks         |     0     |                                |
+| * Number of submodules       |     0     |                                |
+
+[1]  d9aacb4af34c6068f261484384d8d2b76abd4186 (refs/remotes/origin/repo-health-data)
+[2]  966afdffad501db6ecc30bf8c708ee15347e2fb4 (refs/remotes/origin/repo-health-data:repository-health/history/runs)
+[3]  ed642dd8c04852c071062aba552f0e31d1abd804 (refs/remotes/origin/repo-health-data:repository-health/history/top-files-history.csv)
+[4]  f16c4085242c2d2f255f90545982ae45c235db91 (refs/heads/master^{tree})
+[5]  f9b95f9d1372aa88a7ca7af1ce95d91f22b8f5b6 (refs/remotes/origin/repo-health-data:repository-health)
